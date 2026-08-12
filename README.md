@@ -1,3 +1,5 @@
+
+
 # uniRank
 
 ## 简介
@@ -27,7 +29,7 @@ pip install -r requirements.txt --index-url https://pypi.python.org/simple/
 
 ### 2022 科软世界大学学术排名 arwu
 
-kr.py 下载科软世界大学学术排名（Academic Ranking of World Universities，简称ARWU）。
+rk.py 下载科软世界大学学术排名（Academic Ranking of World Universities，简称ARWU）。
 
 json 在线转换 excel
 
